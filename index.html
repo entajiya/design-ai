@@ -361,7 +361,7 @@ const faq=[
  ['كم مدة الوصول للدورة؟','مدى الحياة. تدفعون مرة وحدة وترجعون للدروس متى ما بغيتوا.'],
  ['أقدر أسترد المبلغ؟','لا، الاشتراك غير قابل للاسترداد.'],
  ['كيف أدخل الدورة بعد الشراء؟','من entajiya.academy، سجّلوا الدخول بنفس الإيميل اللي اشتريتوا فيه، وتلقون الدورة في دوراتكم.'],
- ['عندي سؤال ما لقيت جوابه','كلموني على الواتساب من الزر الأخضر، أو راسلوني على entajiya.academy@gmail.com وأرد عليكم.']
+ ['عندي سؤال ما لقيت جوابه','كلموني على الواتساب: <a href="https://wa.me/966506937966" target="_blank" rel="noopener" style="color:var(--teal);font-weight:600" dir="ltr">0506937966</a> وأرد عليكم.']
 ];
 {const bar=document.getElementById('bar'),hero=document.querySelector('.hero'),off=document.querySelector('.offer .box'),end=document.querySelector('.end');const vis=new Set();const io=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?vis.add(e.target):vis.delete(e.target));bar.classList.toggle('on',!vis.size)},{threshold:0});[hero,off,end].forEach(x=>io.observe(x))}
 document.getElementById('faq').innerHTML=faq.map(f=>`<details><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join('');
