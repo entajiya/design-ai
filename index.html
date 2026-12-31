@@ -98,9 +98,10 @@ p{margin:0}
 
 <style>
 .strip{background:var(--sun);overflow:hidden;padding-block:14px;font:800 20px Alexandria;color:var(--navy)}
-.strip div{display:flex;gap:40px;width:max-content;animation:mq 28s linear infinite}
+.strip div{display:flex;gap:40px;width:max-content;animation:mq 28s linear infinite;will-change:transform}
 .strip span::after{content:"✦";margin-inline-start:40px;color:var(--teal)}
-@keyframes mq{to{translate:50% 0}}
+@keyframes mq{from{transform:translate3d(0,0,0)}to{transform:translate3d(50%,0,0)}}
+@media (prefers-reduced-motion:reduce){.strip div{animation:mq 60s linear infinite!important}}
 </style>
 <div class="strip" aria-hidden="true"><div id="mq"></div></div>
 
